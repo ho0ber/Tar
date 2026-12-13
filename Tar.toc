@@ -1,7 +1,8 @@
 ## Interface: 16001
 ## Title: Tar
 ## Notes: Remembers the /tar commands you type in chat and repeats the last one from a macro or keybind.
-## Version: 0.1.0
+## IconTexture: Interface\Icons\Ability_Hunter_SniperShot
+## Version: 0.1.1
 ## SavedVariables: TarDB
 
 Tar.lua
